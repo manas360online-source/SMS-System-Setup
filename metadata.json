@@ -1,0 +1,5 @@
+{
+  "name": "SMS System Setup",
+  "description": "A comprehensive SMS notification platform dashboard for managing OTPs, critical alerts, and delivery tracking with AI-powered template optimization.",
+  "requestFramePermissions": []
+}
